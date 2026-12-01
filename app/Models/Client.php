@@ -1,5 +1,8 @@
 <?php
 
+// SPDX-FileCopyrightText: 2026 Yasser Oussahel
+// SPDX-License-Identifier: AGPL-3.0-only
+
 namespace App\Models;
 
 use Database\Factories\ClientFactory;
